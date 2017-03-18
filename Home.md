@@ -6,13 +6,6 @@ Ce repo est construit à partir de l'Atelier de l'Innovation Innovante (AII) du 
 
 L'objectif était de mettre en place un Vault en suivant le [tutoriel](https://www.vaultproject.io/intro/getting-started/install.html), de voir si on aime, et si on peut l'utiliser plus loin...
 
-Le tuto a une douzaine de pages, que j'ai regroupées en 4 étapes, chacune ayant un objectif annoncé:
-
-0. local (prise en main)
-1. secrets avec aws
-2. auth avec github
-3. stockage avec consul
-
 ### Comment je commence ? ###
 
 Avec
