@@ -20,4 +20,4 @@ Avec
 
 ## Aller plus loin ? ##
 
-A chaque étape, vous trouverez une section "Aller plus loin" ou je tente d'appliquer la leçon dans le monde docker... En attendant, direction [0-local](https://github.com/ebreton/atelier-vault/tree/master/0-local)
+A chaque étape, vous trouverez une section "Aller plus loin" ou je tente d'appliquer la leçon dans le monde docker... En attendant, direction le [setup local](https://github.com/ebreton/atelier-vault/wiki/Setup-en-dev---local)
